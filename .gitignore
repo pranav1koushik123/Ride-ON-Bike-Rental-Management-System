@@ -1,0 +1,23 @@
+# Environment variables
+.env
+**/.env
+
+# Python virtual environments
+venv/
+**/venv/
+__pycache__/
+*.py[cod]
+
+# Django
+*.log
+db.sqlite3
+media/
+
+# Frontend dependencies and build
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+**/.git-old-backup/
